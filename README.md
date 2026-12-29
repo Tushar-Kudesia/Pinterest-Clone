@@ -71,10 +71,6 @@ cd client
 npm start
 ```
 
-## 🖼️ Screenshots
-
-_Add screenshots of the home feed and upload screen._
-
 ## 🔮 Future Improvements
 
 - Personalised image recommendations
